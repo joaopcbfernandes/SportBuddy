@@ -89,3 +89,7 @@ To test on Android, a build must be generated with [EAS Build](https://docs.expo
 **Backend:** Node.js, Express, TypeScript, Firebase Admin SDK (Firestore), Helmet, express-rate-limit.
 
 **Infrastructure:** Firebase Hosting (web frontend), Google App Engine (backend), Firebase Authentication + Firestore (data and auth), EAS Build (Android app builds).
+
+## Academic Context
+
+Developed as a final year project for the Software Engineering course at NOVA FCT (2025/26), continued independently after completion.
